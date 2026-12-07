@@ -1,0 +1,1397 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      HUZUR · North Indian & Mughlai Restaurant in Bandra West, Mumbai
+    </title>
+    <meta
+      name="description"
+      content="Huzur is a fine-casual restaurant in Bandra West serving family recipes from Lahore, the Afghan frontier and Old Bombay. Nihari, Haleem, Kadhai and Huzur's Pulao. Open 12 pm to 1 am."
+    />
+    <meta name="theme-color" content="#44161c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Baskervville:ital@0;1&family=Amiri&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --m: #44161c;
+        --m2: #4f1d1f;
+        --rose: #8b3a42;
+        --blue: #8fa8b8;
+        --cream: #fffcf2;
+        --sand: #d0c8bc;
+        --ink: #2b3330;
+        --burg: #6b0f24;
+        --disp: "Rozha One", Georgia, serif;
+        --body: "Baskervville", Georgia, serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 64px;
+      }
+      body {
+        font: 18px/1.6 var(--body);
+        background: var(--m);
+        color: var(--cream);
+        padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+        -webkit-text-size-adjust: 100%;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      a {
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 2px solid var(--blue);
+        outline-offset: 3px;
+      }
+      .w {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      section {
+        padding: 72px 0;
+      }
+      h2 {
+        font: 400 clamp(30px, 8vw, 48px)/1.1 var(--disp);
+        letter-spacing: 0.01em;
+        margin-bottom: 14px;
+      }
+      h3 {
+        font: italic 400 24px/1.2 var(--body);
+      }
+      p {
+        max-width: 62ch;
+      }
+      .sub {
+        color: var(--blue);
+        font-style: italic;
+        margin-bottom: 28px;
+      }
+      .mot {
+        width: 14px;
+        height: 14px;
+        color: var(--rose);
+        flex: none;
+      }
+      .div {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 0 0 22px;
+      }
+      .div:after {
+        content: "";
+        height: 1px;
+        background: var(--rose);
+        flex: 1;
+        max-width: 160px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 24px;
+        border: 1px solid var(--cream);
+        border-radius: 999px;
+        text-decoration: none;
+        font-size: 17px;
+        min-height: 48px;
+        transition: 0.2s;
+      }
+      .btn.f {
+        background: var(--cream);
+        color: var(--m);
+      }
+      .btn:hover {
+        background: var(--blue);
+        border-color: var(--blue);
+        color: var(--m);
+      }
+      /* nav */
+      header {
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 20;
+        background: rgba(68, 22, 28, 0.94);
+        backdrop-filter: blur(8px);
+        padding-top: env(safe-area-inset-top, 0px);
+        border-bottom: 1px solid rgba(139, 58, 66, 0.6);
+      }
+      .nb {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 60px;
+      }
+      .nb img {
+        height: 24px;
+        width: auto;
+      }
+      nav ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        gap: 26px;
+      }
+      nav a {
+        text-decoration: none;
+      }
+      nav a:hover {
+        color: var(--blue);
+      }
+      #mb {
+        display: none;
+        background: none;
+        border: 1px solid var(--rose);
+        color: var(--cream);
+        border-radius: 8px;
+        width: 46px;
+        height: 42px;
+        font-size: 22px;
+      }
+      @media (max-width: 820px) {
+        #mb {
+          display: block;
+        }
+        nav {
+          position: fixed;
+          inset: 60px 0 auto;
+          background: var(--m);
+          max-height: 0;
+          overflow: hidden;
+          transition: max-height 0.35s;
+        }
+        nav.o {
+          max-height: 420px;
+          border-bottom: 1px solid var(--rose);
+        }
+        nav ul {
+          flex-direction: column;
+          gap: 0;
+          padding: 8px 20px 20px;
+        }
+        nav a {
+          display: block;
+          padding: 14px 0;
+          border-bottom: 1px solid rgba(139, 58, 66, 0.5);
+          font-size: 20px;
+        }
+      }
+      /* hero */
+      .hero {
+        min-height: 100svh;
+        padding: 96px 0 56px;
+        position: relative;
+        text-align: center;
+        background: var(--m) url(assets/theme.png) center top/cover no-repeat;
+        isolation: isolate;
+      }
+      .hero:before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          rgba(68, 22, 28, 0.55),
+          rgba(68, 22, 28, 0.9) 70%,
+          var(--m)
+        );
+        z-index: -1;
+      }
+      .hero .logo {
+        width: min(78vw, 430px);
+        margin: 0 auto 6px;
+      }
+      .ur {
+        font:
+          400 30px/1.2 "Amiri",
+          serif;
+        color: var(--blue);
+        direction: rtl;
+      }
+      .hero p {
+        margin: 10px auto 26px;
+        font-style: italic;
+        font-size: 20px;
+      }
+      .cta {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 40px;
+      }
+      .badge {
+        display: inline-block;
+        margin-bottom: 22px;
+        padding: 6px 16px;
+        border: 1px solid var(--rose);
+        border-radius: 999px;
+        font-size: 15px;
+        color: var(--blue);
+      }
+      .arch {
+        width: min(100%, 360px);
+        margin: 0 auto;
+        border: 2px solid var(--rose);
+        border-radius: 180px 180px 14px 14px;
+        padding: 12px 10px 10px;
+        background: rgba(68, 22, 28, 0.7);
+        overflow: hidden;
+      }
+      .arch .instagram-media {
+        margin: 34px 0 0 !important;
+        min-width: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        border-radius: 4px !important;
+      }
+      .hero-reel video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 9 / 16;
+        object-fit: cover;
+        border-radius: 4px;
+        margin-top: 34px;
+        transform: scale(1.2);
+      }
+      .founder-reel video {
+        transform: scale(1.12);
+      }
+      /* story */
+      .story {
+        background: var(--m2);
+      }
+      .grid {
+        display: grid;
+        gap: 36px;
+      }
+      @media (min-width: 820px) {
+        .grid.two {
+          grid-template-columns: 1fr 1fr;
+          align-items: center;
+        }
+      }
+      q {
+        display: block;
+        font: italic 24px/1.4 var(--body);
+        border-left: 2px solid var(--blue);
+        padding-left: 18px;
+        margin: 26px 0 8px;
+        quotes: none;
+      }
+      cite {
+        font-size: 16px;
+        color: var(--blue);
+      }
+      .facts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1px;
+        background: var(--rose);
+        border: 1px solid var(--rose);
+        margin-top: 28px;
+      }
+      .facts div {
+        background: var(--m2);
+        padding: 16px;
+        font-size: 16px;
+        color: var(--blue);
+      }
+      .facts b {
+        display: block;
+        font: 400 22px var(--disp);
+        color: var(--cream);
+      }
+      /* placeholder images */
+      .ph {
+        position: relative;
+        background: linear-gradient(160deg, #5a2226, #3a1217);
+        border: 1px solid var(--rose);
+        background-size: cover;
+        background-position: center;
+        overflow: hidden;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        aspect-ratio: var(--r, 4/5);
+      }
+      .ph:not(.on):after {
+        content: attr(data-l) "\A add " attr(data-src);
+        white-space: pre;
+        font-size: 14px;
+        color: var(--blue);
+        padding: 12px;
+        font-style: italic;
+      }
+      .ph.on:after {
+        display: none;
+      }
+      .ar {
+        border-radius: 999px 999px 10px 10px;
+      }
+      /* signatures */
+      .rail {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding: 4px 20px 20px;
+        margin: 0 -20px;
+        scrollbar-width: thin;
+      }
+      .rail > * {
+        scroll-snap-align: start;
+        flex: 0 0 min(78vw, 290px);
+      }
+      .dish p {
+        font-size: 16px;
+        margin-top: 6px;
+        color: #e9dfd2;
+      }
+      .dish h3 {
+        margin-top: 14px;
+      }
+      .reel {
+        background: var(--m2);
+        border: 1px solid var(--rose);
+        border-radius: 12px;
+        padding: 10px;
+        overflow: hidden;
+      }
+      .reel .instagram-media {
+        min-width: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+      }
+      .reel small {
+        display: block;
+        padding: 8px 4px 2px;
+        color: var(--blue);
+        font-style: italic;
+      }
+      @media (min-width: 1000px) {
+        .rail {
+          flex-wrap: wrap;
+          overflow: visible;
+        }
+        .rail > * {
+          flex: 0 0 calc(25% - 12px);
+        }
+      }
+      /* menu (sand, like the printed menu) */
+      .menu {
+        background: var(--sand);
+        color: var(--ink);
+        position: relative;
+      }
+      .menu .w {
+        position: relative;
+        border-left: 1px solid var(--burg);
+        border-right: 1px solid var(--burg);
+        padding-top: 0;
+      }
+      .menu h2,
+      .menu h3 {
+        color: var(--burg);
+      }
+      .menu .sub {
+        color: #6b5f58;
+      }
+      .menu .mot {
+        color: var(--burg);
+      }
+      .tabs {
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        padding: 4px 0 16px;
+        scrollbar-width: none;
+      }
+      .tabs button {
+        flex: none;
+        font: italic 18px var(--body);
+        background: none;
+        border: 1px solid var(--burg);
+        color: var(--burg);
+        padding: 10px 18px;
+        border-radius: 999px;
+        min-height: 44px;
+        cursor: pointer;
+      }
+      .tabs button[aria-selected="true"] {
+        background: var(--burg);
+        color: var(--sand);
+      }
+      .it {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 2px 16px;
+        padding: 16px 0;
+      }
+      .it h4 {
+        font: 400 21px/1.25 var(--body);
+      }
+      .it h4 small {
+        font-size: 15px;
+      }
+      .it p {
+        grid-column: 1;
+        font-size: 16px;
+        color: #4a4a46;
+        line-height: 1.45;
+      }
+      .pr {
+        grid-row: 1;
+        grid-column: 2;
+        font-size: 19px;
+        white-space: nowrap;
+        color: var(--burg);
+      }
+      .fav .mot {
+        display: inline-block;
+        margin-right: 6px;
+        vertical-align: -1px;
+      }
+      .grp {
+        margin: 22px 0 4px;
+        font: italic 26px var(--body);
+        color: var(--burg);
+      }
+      .note {
+        font-size: 15px;
+        color: #6b5f58;
+        margin-top: 18px;
+      }
+      @media (min-width: 820px) {
+        #ml {
+          columns: 2;
+          column-gap: 56px;
+        }
+        .it {
+          break-inside: avoid;
+        }
+        .grp {
+          break-after: avoid;
+          margin-top: 0;
+        }
+      }
+      /* gallery */
+      .gal {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .gal .ph:nth-child(1),
+      .gal .ph:nth-child(4) {
+        grid-column: span 2;
+        --r: 16/9;
+      }
+      @media (min-width: 820px) {
+        .gal {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .gal .ph:nth-child(n) {
+          grid-column: auto;
+          --r: 4/5;
+        }
+        .gal .ph:nth-child(1) {
+          grid-column: span 2;
+          --r: 16/10;
+        }
+      }
+      /* founders */
+      .story2 {
+        background: var(--m2);
+      }
+      .team {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin: 24px 0;
+      }
+      .team h3 {
+        font-size: 21px;
+        margin-top: 10px;
+      }
+      .team small {
+        color: var(--blue);
+        display: block;
+        line-height: 1.3;
+      }
+      /* reviews */
+      .rev {
+        background: rgba(255, 252, 242, 0.06);
+        border: 1px solid var(--rose);
+        border-radius: 14px;
+        padding: 22px;
+      }
+      .rev p {
+        font-size: 17px;
+      }
+      .rev b {
+        display: block;
+        margin-top: 14px;
+        font-weight: 400;
+        color: var(--blue);
+      }
+      .st {
+        color: var(--cream);
+        letter-spacing: 3px;
+        font-size: 15px;
+      }
+      /* visit */
+      .visit {
+        background: var(--m2);
+      }
+      .info {
+        display: grid;
+        gap: 22px;
+      }
+      .info h3 {
+        font-size: 21px;
+        color: var(--blue);
+      }
+      .info a {
+        text-decoration-color: var(--rose);
+      }
+      footer {
+        text-align: center;
+        padding: 40px 20px;
+        border-top: 1px solid var(--rose);
+        font-size: 15px;
+        color: var(--blue);
+      }
+      footer img {
+        height: 30px;
+        margin: 0 auto 14px;
+      }
+      /* sticky mobile bar */
+      .bar {
+        position: fixed;
+        inset: auto 0 0;
+        z-index: 20;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        background: var(--cream);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .bar a {
+        text-align: center;
+        text-decoration: none;
+        color: var(--m);
+        padding: 16px 4px;
+        font-size: 17px;
+        border-right: 1px solid var(--sand);
+      }
+      @media (min-width: 820px) {
+        .bar {
+          display: none;
+        }
+        body {
+          padding-bottom: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="m" viewBox="0 0 5 5">
+        <g fill="currentColor">
+          <rect x="2" width="1" height="1" />
+          <rect x="1" y="1" width="3" height="1" />
+          <rect y="2" width="2" height="1" />
+          <rect x="3" y="2" width="2" height="1" />
+          <rect x="1" y="3" width="3" height="1" />
+          <rect x="2" y="4" width="1" height="1" />
+        </g>
+        <rect x="2" y="2" width="1" height="1" fill="#8fa8b8" />
+      </symbol>
+    </svg>
+
+    <header>
+      <div class="w nb">
+        <a href="#top" aria-label="Huzur home"
+          ><img src="assets/logo-wordmark.png" alt="HUZUR"
+        /></a>
+        <button id="mb" aria-label="Menu" aria-expanded="false">☰</button>
+        <nav id="nv">
+          <ul>
+            <li><a href="#story">Our story</a></li>
+            <li><a href="#signatures">Signatures</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#founders">Founders</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#visit">Visit</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="w">
+          <img class="logo" src="assets/logo-wordmark.png" alt="HUZUR" />
+          <div class="ur" lang="ur">حضور</div>
+          <p>Muntazir-e-Mehfil. Awaiting the gathering.</p>
+          <span class="badge" id="open">Open daily, 12 pm to 1 am</span>
+          <div class="cta">
+            <a class="btn f" href="tel:+919930888890">Call to reserve</a
+            ><a class="btn" href="#menu">See the menu</a>
+          </div>
+          <div class="arch hero-reel">
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="assets/theme.png"
+              aria-label="Huzur restaurant video"
+            >
+              <source src="assets/hero-reel.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="w grid two">
+          <div>
+            <div class="div">
+              <svg class="mot"><use href="#m" /></svg>
+            </div>
+            <h2>A mother's recipes, a courtyard, old Bombay</h2>
+            <p>
+              In Urdu, <i>huzur</i> is what you call someone you want to honour.
+              That is the whole idea here: every guest is the guest of honour.
+            </p>
+            <p style="margin-top: 14px">
+              Huzur grew out of the family recipes and food memories of Zareen
+              Baig. Nihari, Haleem and Paya cook overnight. The Haleem is still
+              finished with a wooden ghotni. Kadhai arrives in the same vessel
+              it was cooked in. The flavours come from Lahori, Shinwari and
+              Afghan kitchens, and from the streets of old Bombay.
+            </p>
+            <q
+              >These recipes have been part of my life for as long as I can
+              remember, and I wanted to preserve not just their flavours, but
+              the feeling and care that came with them.</q
+            >
+            <cite
+              >Zareen Baig, co-founder and Culinary & Creative Director</cite
+            >
+            <div class="facts">
+              <div><b>45</b>seats, in a 1,000 sq ft room</div>
+              <div><b>Overnight</b>Nihari, Haleem, Paya</div>
+              <div><b>Courtyard</b>with a fountain at its heart</div>
+              <div><b>Tea window</b>for chai to go</div>
+            </div>
+          </div>
+          <div
+            class="ph ar"
+            data-src="assets/courtyard.jpg"
+            data-l="Courtyard and fountain"
+            style="--r: 3/4"
+          ></div>
+        </div>
+      </section>
+
+      <section id="signatures">
+        <div class="w">
+          <div class="div">
+            <svg class="mot"><use href="#m" /></svg>
+          </div>
+          <h2>Cooked with patience</h2>
+          <p class="sub">Slow food, long marinades, family spice blends.</p>
+          <div class="rail" id="sg"></div>
+          <h3 style="margin: 18px 0 14px">From the kitchen</h3>
+          <div class="rail">
+            <div class="reel">
+              <blockquote
+                class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/reel/DewkFXVIiMb/"
+                data-instgrm-version="14"
+              >
+                <a
+                  href="https://www.instagram.com/reel/DewkFXVIiMb/"
+                  target="_blank"
+                  rel="noopener"
+                  >Watch on Instagram</a
+                >
+              </blockquote>
+              <small>Huzur's Pulao</small>
+            </div>
+            <div class="reel">
+              <blockquote
+                class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/reel/DemW3wkI_3F/"
+                data-instgrm-version="14"
+              >
+                <a
+                  href="https://www.instagram.com/reel/DemW3wkI_3F/"
+                  target="_blank"
+                  rel="noopener"
+                  >Watch on Instagram</a
+                >
+              </blockquote>
+              <small>Huzur ki Haleem</small>
+            </div>
+            <div class="reel">
+              <blockquote
+                class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/reel/DfE3-FtosP6/"
+                data-instgrm-version="14"
+              >
+                <a
+                  href="https://www.instagram.com/reel/DfE3-FtosP6/"
+                  target="_blank"
+                  rel="noopener"
+                  >Watch on Instagram</a
+                >
+              </blockquote>
+              <small>Lahori Nashta</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu" id="menu">
+        <div class="w">
+          <div style="height: 48px"></div>
+          <div class="div">
+            <svg class="mot"><use href="#m" /></svg>
+          </div>
+          <h2>The menu</h2>
+          <p class="sub">
+            Prices in ₹.
+            <svg class="mot" style="display: inline; vertical-align: -1px">
+              <use href="#m" />
+            </svg>
+            marks house favourites.
+          </p>
+          <div class="tabs" role="tablist" id="tb"></div>
+          <div id="ml"></div>
+          <p class="note">
+            Vegetarian dishes are available across the menu. Please tell us
+            about any allergies when you order.
+          </p>
+          <div style="height: 48px"></div>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <div class="w">
+          <div class="div">
+            <svg class="mot"><use href="#m" /></svg>
+          </div>
+          <h2>Step into the courtyard</h2>
+          <p class="sub">Terracotta, sage green, Urdu on every wall.</p>
+          <div class="gal">
+            <div
+              class="ph"
+              data-src="assets/courtyard-wide.jpg"
+              data-l="Courtyard"
+            ></div>
+            <div
+              class="ph"
+              data-src="assets/urdu-wall.jpg"
+              data-l="Urdu calligraphy wall"
+            ></div>
+            <div
+              class="ph"
+              data-src="assets/entrance.jpg"
+              data-l="Entrance"
+            ></div>
+            <div
+              class="ph"
+              data-src="assets/tea-window.jpg"
+              data-l="Tea window"
+            ></div>
+            <div
+              class="ph"
+              data-src="assets/seating.jpg"
+              data-l="Interior seating"
+            ></div>
+            <div
+              class="ph"
+              data-src="assets/table-spread.jpg"
+              data-l="A table spread"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story2" id="founders">
+        <div class="w grid two">
+          <div>
+            <div class="div">
+              <svg class="mot"><use href="#m" /></svg>
+            </div>
+            <h2>Meet the founders</h2>
+            <p>
+              Zareen Baig and Atiq Kapadia, the team behind Zima next door,
+              built Huzur as a home for recipes that deserved a new generation
+              of guests. Zareen guides the kitchen. Many dishes come from her
+              family, and from food memories she shares with her mother.
+            </p>
+            <div class="team">
+              <div>
+                <div
+                  class="ph ar"
+                  data-src="assets/zareen.jpg"
+                  data-l="Zareen Baig"
+                ></div>
+                <h3>Zareen Baig</h3>
+                <small>Co-founder, Culinary & Creative Director</small>
+              </div>
+              <div>
+                <div
+                  class="ph ar"
+                  data-src="assets/atiq.jpg"
+                  data-l="Atiq Kapadia"
+                ></div>
+                <h3>Atiq Kapadia</h3>
+                <small>Co-founder</small>
+              </div>
+            </div>
+          </div>
+          <div class="arch hero-reel founder-reel">
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="assets/theme.png"
+              aria-label="Huzur founders video"
+            >
+              <source src="assets/founders-reel.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews">
+        <div class="w">
+          <div class="div">
+            <svg class="mot"><use href="#m" /></svg>
+          </div>
+          <h2>Kind words from our guests</h2>
+          <p class="sub">Five stars, every time.</p>
+          <div class="rail">
+            <div class="rev">
+              <div class="st">★★★★★</div>
+              <p>
+                Had a wonderful experience at Huzur! The food was absolutely
+                delicious, and everything we tried was full of flavour. Loved
+                the Peshawari Chicken Kadai paired with butter naan. Beautiful
+                vintage interiors, warm hospitality and a lovely atmosphere. A
+                perfect spot for a family dinner.
+              </p>
+              <b>Aisha Jethwa</b>
+            </div>
+            <div class="rev">
+              <div class="st">★★★★★</div>
+              <p>
+                Great variety in the menu and beautifully presented dishes. The
+                service was warm, attentive and efficient. The ambience is
+                gorgeous, elegant, inviting and perfect for a relaxed meal with
+                friends or family.
+              </p>
+              <b>Shafak Adenwala</b>
+            </div>
+            <div class="rev">
+              <div class="st">★★★★★</div>
+              <p>
+                Loved everything about this place, from the delicious food and
+                beautiful presentation to the lovely ambience. Every dish we
+                tried was full of flavour and absolutely worth it. A must-visit
+                if you’re in Bandra.
+              </p>
+              <b>Iqra Shaikh</b>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit" id="visit">
+        <div class="w grid two">
+          <div class="info">
+            <div>
+              <div class="div">
+                <svg class="mot"><use href="#m" /></svg>
+              </div>
+              <h2>Come as our guest</h2>
+            </div>
+            <div>
+              <h3>Address</h3>
+              <p>
+                Ground Floor, Mangal Kunj Building, Corner of 32nd & 36th Road,
+                off Linking Road, near National College, Bandra West, Mumbai
+                400050
+              </p>
+            </div>
+            <div>
+              <h3>Timings</h3>
+              <p>Every day, 12 pm to 1 am</p>
+            </div>
+            <div>
+              <h3>Reservations & takeaway</h3>
+              <p><a href="tel:+919930888890">+91 99308 88890</a></p>
+            </div>
+            <div>
+              <h3>Follow along</h3>
+              <p>
+                <a
+                  href="https://www.instagram.com/huzur.in/"
+                  target="_blank"
+                  rel="noopener"
+                  >@huzur.in on Instagram</a
+                >
+              </p>
+            </div>
+            <div class="cta" style="justify-content: flex-start; margin: 0">
+              <a
+                class="btn f"
+                href="https://maps.app.goo.gl/CeRfQ616PDkxvrc1A"
+                target="_blank"
+                rel="noopener"
+                >Get directions</a
+              ><a class="btn" href="tel:+919930888890">Call now</a>
+            </div>
+          </div>
+          <div
+            class="ph ar"
+            data-src="assets/entrance-night.jpg"
+            data-l="Entrance at night"
+            style="--r: 3/4"
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <img src="assets/logo-wordmark.png" alt="HUZUR" />
+      <p>Muntazir-e-Mehfil · Bandra West, Mumbai</p>
+      <p style="margin-top: 6px">© 2026 Huzur</p>
+    </footer>
+
+    <div class="bar">
+      <a href="tel:+919930888890">Call</a
+      ><a
+        href="https://maps.app.goo.gl/CeRfQ616PDkxvrc1A"
+        target="_blank"
+        rel="noopener"
+        >Directions</a
+      ><a href="#menu" style="border: 0">Menu</a>
+    </div>
+
+    <script>
+      // ---- Signature dishes (photo slots: assets/dish-*.jpg)
+      const SG = [
+        [
+          "Nihari",
+          "Mutton braised low and slow overnight in a deeply spiced gravy.",
+          "nihari",
+        ],
+        [
+          "Haleem",
+          "Seven lentils, wheat and barley, mashed with a wooden ghotni until silky.",
+          "haleem",
+        ],
+        [
+          "Kadhai",
+          "Cooked and served in the same pot, still carrying the heat of the stove.",
+          "kadhai",
+        ],
+        [
+          "Huzur's Pulao",
+          "Charcoal-grilled whole rib or chicken over fragrant pulao, made to share.",
+          "pulao",
+        ],
+        [
+          "Chooza Tikka",
+          "Half chicken marinated overnight, grilled until seasoned to the bone.",
+          "chooza",
+        ],
+        [
+          "Lahori Nashta",
+          "Spiced chana, sweet halwa, aloo and a hot puri on one plate.",
+          "nashta",
+        ],
+        [
+          "Kulfi Soft Serve",
+          "A modern take on a traditional favourite.",
+          "kulfi",
+        ],
+      ];
+      document.getElementById("sg").innerHTML = SG.map(
+        (d) =>
+          `<div class="dish"><div class="ph ar" data-src="assets/dish-${d[2]}.jpg" data-l="${d[0]}" style="--r:4/5"></div><h3>${d[0]}</h3><p>${d[1]}</p></div>`,
+      ).join("");
+
+      // ---- Menu data: [name, description, price, favourite]
+      const MENU = {
+        "Nashta & Galiyon Se": [
+          [
+            "All Day Nashta",
+            [
+              [
+                "Lahori Nashta",
+                "Spiced chana, sweet halwa, aloo and one hot puri on a single plate.",
+                "350",
+              ],
+              [
+                "Kheema Pao",
+                "Mutton kheema in our own spice blend, with buttered Mumbai pao.",
+                "550",
+              ],
+              [
+                "Anda Bhurji",
+                "Two eggs scrambled with onion, tomato, green chilli and house masala, with pao.",
+                "150",
+              ],
+              [
+                "Desi Omelette",
+                "A fluffy double omelette with desi spices, with pao.",
+                "150",
+              ],
+            ],
+          ],
+          [
+            "Galiyon Se",
+            [
+              [
+                "Bun Kebab",
+                "Mutton shami kebab in a soft bun with our khaas chutneys.",
+                "490",
+              ],
+              [
+                "Seekh Roll (Chicken / Mutton)",
+                "Seekh in warm paratha with onions and chutneys.",
+                "280/390",
+              ],
+              [
+                "Bihari Roll (Chicken / Mutton)",
+                "Bihari boti in warm paratha with onions and chutneys.",
+                "280/390",
+              ],
+              [
+                "Khatakhat",
+                "Bheja, gurda and kheema tossed over high heat with green chillies.",
+                "550",
+              ],
+            ],
+          ],
+        ],
+        "Sigdi & Breads": [
+          [
+            "Sigdi",
+            [
+              [
+                "Seekh Kebab (Chicken / Mutton)",
+                "Minced with herbs and spices, skewered and charcoal grilled.",
+                "350/750",
+              ],
+              [
+                "Chooza Tikka",
+                "Half chicken marinated overnight, grilled with ehtimaam until seasoned to the bone.",
+                "750",
+                1,
+              ],
+              [
+                "Murg Bhatti",
+                "Chicken marinated in yoghurt, herbs and chilli, grilled for a gentle char.",
+                "550",
+              ],
+              [
+                "Bihari Boti (Chicken / Mutton)",
+                "Tender cuts in traditional Bihari spices, charcoal grilled, with warm paratha.",
+                "350/750",
+                1,
+              ],
+              [
+                "Paneer Bhatti",
+                "Paneer in yoghurt, herbs and chilli, grilled until lightly charred.",
+                "350",
+              ],
+            ],
+          ],
+          [
+            "Roti & Breads",
+            [
+              [
+                "Peshawari Naan",
+                "Brushed with butter, sprinkled with sesame, baked in the tandoor.",
+                "90",
+              ],
+              [
+                "Plain Naan",
+                "Soft, traditional naan baked in the tandoor.",
+                "90",
+              ],
+              [
+                "Puri",
+                "Delicately puffed until light, golden and crisp.",
+                "90",
+              ],
+            ],
+          ],
+        ],
+        "Kadhai & Signatures": [
+          [
+            "Kadhai",
+            [
+              [
+                "Peshawari Chicken Kadhai",
+                "Slow-cooked with tomato, ginger and green chilli.",
+                "650",
+              ],
+              [
+                "Shinwari Kadhai (Chicken / Mutton)",
+                "Cooked gently with tomato, green chilli and a light blend of spices.",
+                "650/950",
+              ],
+              [
+                "Namkeen Shank Kadhai",
+                "Lamb shank with pepper, yoghurt and lemon. Rich and deeply savoury.",
+                "950",
+              ],
+              [
+                "Kheema Kadhai",
+                "Minced mutton sizzled with tomato, ginger and chilli, finished with crushed whole spices.",
+                "950",
+              ],
+            ],
+          ],
+          [
+            "Huzur's Signatures",
+            [
+              [
+                "Huzur's Pulao with Mutton Ribs",
+                "Tender ribs in our khaas masala over fragrant pulao. Serves 4 to 5.",
+                "4250",
+                1,
+              ],
+              [
+                "Huzur's Pulao with Chicken",
+                "Whole chicken in our khaas masala, charcoal grilled, over pulao. Serves 2 to 3.",
+                "2000",
+                1,
+              ],
+              [
+                "Huzur's Pulao",
+                "Long-grain rice layered with whole spices, slow-cooked on dum.",
+                "390",
+              ],
+            ],
+          ],
+        ],
+        "Deg & Dastarkhwan": [
+          [
+            "Deg & Dastarkhwan",
+            [
+              [
+                "Haleem",
+                "Mutton, seven lentils, wheat and barley, slow-cooked for hours, finished with crisp onions and lemon.",
+                "490",
+                1,
+              ],
+              [
+                "Nihari",
+                "Mutton braised low and slow overnight in a deeply spiced gravy.",
+                "850",
+                1,
+              ],
+              [
+                "Paya",
+                "Lamb trotters simmered for hours in a rich and soulful shorba.",
+                "550",
+              ],
+              [
+                "Makhani (Paneer / Chicken)",
+                "Tomato butter gravy finished with a touch of cream.",
+                "650",
+              ],
+              [
+                "Dal Tadka",
+                "Yellow lentils with a ghee tadka of cumin, garlic and chilli.",
+                "325",
+              ],
+              [
+                "Dal Khichdi",
+                "Rice and lentils slow-cooked until comforting, with a warm ghee tadka.",
+                "350",
+              ],
+              [
+                "Biryani (Chicken / Mutton)",
+                "Basmati layered with saffron and crisp fried onions, slow-cooked on dum.",
+                "525/750",
+              ],
+            ],
+          ],
+        ],
+        "Chai, Sharbat & Meetha": [
+          [
+            "Chai Ki Mehfil",
+            [
+              [
+                "Kadak Chai",
+                "Milk tea, slow-brewed with aromatic spices.",
+                "50",
+              ],
+              [
+                "Peshawari Qahwa",
+                "Cardamom, cinnamon and warming spices.",
+                "90",
+              ],
+              [
+                "Desi Coffee",
+                "Strong milk coffee, brewed the traditional way.",
+                "70",
+              ],
+              [
+                "Bun Maska",
+                "A warm bun with a generous spread of butter.",
+                "140",
+              ],
+              [
+                "Malai Paratha",
+                "Paratha topped with fresh malai, rich and simple.",
+                "290",
+              ],
+            ],
+          ],
+          [
+            "Sharbat",
+            [
+              ["Nairang", "Pomegranate, coconut and lemon.", "150"],
+              [
+                "Matka Lassi",
+                "Chilled yoghurt lassi in a clay pot, thick and cool.",
+                "100",
+              ],
+              [
+                "Fresh Sugarcane Juice",
+                "Pressed fresh, lightly chilled.",
+                "150",
+              ],
+            ],
+          ],
+          [
+            "Meetha",
+            [
+              [
+                "Kulfi Soft Serve",
+                "A modern take on a traditional favourite.",
+                "200",
+                1,
+              ],
+            ],
+          ],
+        ],
+      };
+      const tb = document.getElementById("tb"),
+        ml = document.getElementById("ml"),
+        keys = Object.keys(MENU);
+      function show(k) {
+        [...tb.children].forEach((b) =>
+          b.setAttribute("aria-selected", b.textContent === k),
+        );
+        ml.innerHTML = MENU[k]
+          .map(
+            (g) =>
+              `<div class="grp">${g[0]}</div>` +
+              g[1]
+                .map((i) => {
+                  const n = i[0].replace(/\s\((.*)\)/, " <small>($1)</small>");
+                  return `<div class="it${i[3] ? " fav" : ""}"><h4>${i[3] ? '<svg class="mot"><use href="#m"/></svg>' : ""}${n}</h4><span class="pr">₹${i[2]}</span><p>${i[1]}</p></div>`;
+                })
+                .join(""),
+          )
+          .join("");
+      }
+      keys.forEach((k) => {
+        const b = document.createElement("button");
+        b.textContent = k;
+        b.setAttribute("role", "tab");
+        b.onclick = () => show(k);
+        tb.append(b);
+      });
+      show(keys[0]);
+
+      // ---- Photo slots: show the image if the file exists, else the labelled placeholder
+      function slots() {
+        document.querySelectorAll(".ph:not(.on)").forEach((e) => {
+          const i = new Image();
+          i.onload = () => {
+            e.style.backgroundImage = `url(${e.dataset.src})`;
+            e.classList.add("on");
+            e.setAttribute("role", "img");
+            e.setAttribute("aria-label", e.dataset.l);
+          };
+          i.src = e.dataset.src;
+        });
+      }
+      slots();
+
+      // ---- Nav, open-now badge
+      const mb = document.getElementById("mb"),
+        nv = document.getElementById("nv");
+      mb.onclick = () => {
+        const o = nv.classList.toggle("o");
+        mb.setAttribute("aria-expanded", o);
+      };
+      nv.onclick = (e) => {
+        if (e.target.tagName === "A") {
+          nv.classList.remove("o");
+          mb.setAttribute("aria-expanded", false);
+        }
+      };
+      try {
+        const h =
+          +new Date().toLocaleString("en-US", {
+            timeZone: "Asia/Kolkata",
+            hour: "numeric",
+            hour12: false,
+          }) % 24;
+        document.getElementById("open").textContent =
+          h >= 12 || h < 1 ? "Open now · until 1 am" : "Opens at 12 pm today";
+      } catch (e) {}
+
+      // ---- Instagram embeds load once, after the page is idle
+      window.addEventListener("load", () =>
+        setTimeout(() => {
+          const s = document.createElement("script");
+          s.async = true;
+          s.src = "https://www.instagram.com/embed.js";
+          document.body.appendChild(s);
+        }, 400),
+      );
+    </script>
+  </body>
+</html>
